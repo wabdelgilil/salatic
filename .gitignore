@@ -4,6 +4,8 @@
 *.jks
 keystore.properties
 Salatic-*.apk
+hs_err_pid*.log
+replay_pid*.log
 /.idea/
 .DS_Store
 /build
@@ -15,3 +17,5 @@ local.properties
 *.jks
 keystore.properties
 Salatic-*.apk
+hs_err_pid*.log
+replay_pid*.log
