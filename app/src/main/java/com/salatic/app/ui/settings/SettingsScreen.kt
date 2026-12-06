@@ -1,9 +1,12 @@
 package com.salatic.app.ui.settings
 
 import android.Manifest
+import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
+import android.net.Uri
 import android.os.Build
+import android.os.PowerManager
 import android.provider.Settings
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -111,6 +114,8 @@ fun SettingsScreen(
         true
     }
     val hasExactAlarmPermission = PrayerAlarmScheduler.canScheduleExactAlarms(context)
+    val powerManager = context.getSystemService(Context.POWER_SERVICE) as PowerManager
+    val isIgnoringBatteryOpt = powerManager.isIgnoringBatteryOptimizations(context.packageName)
 
     Scaffold(
         topBar = {
@@ -426,6 +431,23 @@ fun SettingsScreen(
                         onClick = {
                             if (!hasExactAlarmPermission && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
                                 context.startActivity(Intent(Settings.ACTION_REQUEST_SCHEDULE_EXACT_ALARM))
+                            }
+                        }
+                    )
+                    Spacer(Modifier.height(8.dp))
+                    SettingsClickRow(
+                        title = stringResource(R.string.battery_opt_title),
+                        value = stringResource(
+                            if (isIgnoringBatteryOpt) R.string.permission_granted else R.string.permission_needed
+                        ),
+                        onClick = {
+                            if (!isIgnoringBatteryOpt) {
+                                runCatching {
+                                    val intent = Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS).apply {
+                                        data = Uri.parse("package:${context.packageName}")
+                                    }
+                                    context.startActivity(intent)
+                                }
                             }
                         }
                     )

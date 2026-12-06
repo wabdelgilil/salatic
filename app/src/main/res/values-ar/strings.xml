@@ -62,8 +62,8 @@
 
     <!-- Audio Settings -->
     <string name="adhan_sound">صوت الأذان</string>
-    <string name="sound_adhan_soft">نغمة أذان هادئة</string>
-    <string name="sound_takbir_short">تنبيه تكبيرة قصير</string>
+    <string name="sound_adhan_soft">الشيخ محمد رفعت (مصر)</string>
+    <string name="sound_takbir_short">تكبيرة قصيرة</string>
     <string name="iqama_sound">نغمة تنبيه الإقامة</string>
     <string name="test_adhan_sound">معاينة صوت الأذان</string>
     <string name="test_iqama_sound">معاينة صوت الإقامة</string>
@@ -92,6 +92,7 @@
     <string name="theme_dark">داكن</string>
     <string name="notification_permission_title">صلاحية الإشعارات</string>
     <string name="exact_alarm_permission_title">المنبهات الدقيقة</string>
+    <string name="battery_opt_title">العمل الدائم في الخلفية (استثناء البطارية)</string>
     <string name="permission_granted">مفعّلة</string>
     <string name="permission_needed">اضغط للتفعيل</string>
 
@@ -100,6 +101,11 @@
     <string name="channel_adhan_desc">إشعارات دخول وقت الصلاة والأذان</string>
     <string name="channel_iqama_name">تنبيهات الإقامة</string>
     <string name="channel_iqama_desc">إشعارات وقت إقامة الصلاة</string>
+    <string name="channel_status_name">إشعار الصلاة القادمة الدائم</string>
+    <string name="channel_status_desc">إشعار صامت يبقي التطبيق يعمل في الخلفية ويعرض الصلاة القادمة</string>
+    <string name="keep_alive_running">يعمل في الخلفية</string>
+    <string name="status_next_prayer_title">الصلاة القادمة: %1$s — %2$s</string>
+    <string name="status_iqama_title">إقامة صلاة %1$s — %2$s</string>
     <string name="notif_adhan_title">حان الآن موعد أذان %1$s</string>
     <string name="notif_adhan_body">اقلب الهاتف على وجهه أو اضغط إيقاف لكتم الصوت</string>
     <string name="notif_iqama_title">حان موعد إقامة صلاة %1$s</string>

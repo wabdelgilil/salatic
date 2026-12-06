@@ -52,8 +52,9 @@ class PrayerAlarmReceiver : BroadcastReceiver() {
                     }
                 }
 
-                // Reschedule upcoming prayers and refresh widget
+                // Reschedule upcoming prayers, keep-alive status notification, and refresh widget
                 PrayerAlarmScheduler.scheduleAll(context.applicationContext, prefs)
+                PrayerKeepAliveService.startOrRefresh(context.applicationContext)
                 PrayerWidgetUpdater.updateAll(context.applicationContext)
             } finally {
                 pendingResult.finish()

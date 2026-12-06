@@ -22,6 +22,7 @@ import com.salatic.app.data.model.UserPreferences
 import com.salatic.app.service.AdhanPlaybackService
 import com.salatic.app.service.PlaybackState
 import com.salatic.app.service.PrayerAlarmScheduler
+import com.salatic.app.service.PrayerKeepAliveService
 import com.salatic.app.widget.PrayerWidgetUpdater
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -115,10 +116,11 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
             }
         }
 
-        // Schedule alarms on startup and run smart location check if not yet set
+        // Schedule alarms on startup, start permanent background status service, and check location
         viewModelScope.launch {
             val prefs = dataStore.getPreferences()
             PrayerAlarmScheduler.scheduleAll(appContext, prefs)
+            PrayerKeepAliveService.startOrRefresh(appContext)
             PrayerWidgetUpdater.updateAll(appContext)
             if (!prefs.hasSetLocation) {
                 detectLocation(silent = true)
@@ -284,6 +286,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     private suspend fun rescheduleAndRefresh() {
         val prefs = dataStore.getPreferences()
         PrayerAlarmScheduler.scheduleAll(appContext, prefs)
+        PrayerKeepAliveService.startOrRefresh(appContext)
         PrayerWidgetUpdater.updateAll(appContext)
     }
 

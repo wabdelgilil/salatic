@@ -61,8 +61,8 @@ import com.salatic.app.data.model.PrayerType
 import com.salatic.app.service.NotificationHelper
 import com.salatic.app.service.PlaybackState
 import com.salatic.app.ui.HomeUiState
-import com.salatic.app.ui.theme.EmeraldDark
-import com.salatic.app.ui.theme.EmeraldPrimary
+import com.salatic.app.ui.theme.BlueDark
+import com.salatic.app.ui.theme.BluePrimary
 import com.salatic.app.ui.theme.GoldAccent
 import com.salatic.app.ui.theme.GoldSoft
 import java.time.ZoneId
@@ -252,7 +252,7 @@ private fun HeroPrayerCard(
     val gradientColors = if (isIqama) {
         listOf(Color(0xFFB45309), Color(0xFF78350F))
     } else {
-        listOf(EmeraldPrimary, EmeraldDark)
+        listOf(BluePrimary, BlueDark)
     }
 
     val hijriText = remember(state.currentDate, isArabic) {

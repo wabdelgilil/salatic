@@ -62,7 +62,7 @@
 
     <!-- Audio Settings -->
     <string name="adhan_sound">Adhan Sound</string>
-    <string name="sound_adhan_soft">Calm Adhan Tone</string>
+    <string name="sound_adhan_soft">Sheikh Mohamed Refaat (Egypt)</string>
     <string name="sound_takbir_short">Short Takbir Tone</string>
     <string name="iqama_sound">Iqama Alert Tone</string>
     <string name="test_adhan_sound">Preview Adhan Sound</string>
@@ -92,6 +92,7 @@
     <string name="theme_dark">Dark</string>
     <string name="notification_permission_title">Notifications</string>
     <string name="exact_alarm_permission_title">Exact Alarms</string>
+    <string name="battery_opt_title">Background Reliability (Battery)</string>
     <string name="permission_granted">Enabled</string>
     <string name="permission_needed">Tap to enable</string>
 
@@ -100,6 +101,11 @@
     <string name="channel_adhan_desc">Prayer time Adhan notifications</string>
     <string name="channel_iqama_name">Iqama Alerts</string>
     <string name="channel_iqama_desc">Iqama reminder notifications</string>
+    <string name="channel_status_name">Permanent Prayer Status</string>
+    <string name="channel_status_desc">Silent persistent notification showing the next prayer</string>
+    <string name="keep_alive_running">Running in background</string>
+    <string name="status_next_prayer_title">Next: %1$s at %2$s</string>
+    <string name="status_iqama_title">Iqama for %1$s at %2$s</string>
     <string name="notif_adhan_title">Time for %1$s Prayer</string>
     <string name="notif_adhan_body">Flip phone face-down or tap Stop to silence</string>
     <string name="notif_iqama_title">Iqama for %1$s Prayer</string>

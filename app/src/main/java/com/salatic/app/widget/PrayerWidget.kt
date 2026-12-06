@@ -89,7 +89,7 @@ class PrayerWidget : GlanceAppWidget() {
         timeText: String,
         isIqama: Boolean
     ) {
-        val bgColor = if (isIqama) Color(0xFF78350F) else Color(0xFF064E3B)
+        val bgColor = if (isIqama) Color(0xFF78350F) else Color(0xFF1E3A8A)
         val accentColor = Color(0xFFFDE68A)
 
         Column(
@@ -108,7 +108,7 @@ class PrayerWidget : GlanceAppWidget() {
                 Text(
                     text = subtitle,
                     style = TextStyle(
-                        color = ColorProvider(Color(0xFFCCFBF1)),
+                        color = ColorProvider(Color(0xFFDBEAFE)),
                         fontSize = 12.sp
                     )
                 )

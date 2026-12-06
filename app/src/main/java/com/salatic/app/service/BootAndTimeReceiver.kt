@@ -20,6 +20,7 @@ class BootAndTimeReceiver : BroadcastReceiver() {
             try {
                 val prefs = SettingsDataStore(context.applicationContext).getPreferences()
                 PrayerAlarmScheduler.scheduleAll(context.applicationContext, prefs)
+                PrayerKeepAliveService.startOrRefresh(context.applicationContext)
                 PrayerWidgetUpdater.updateAll(context.applicationContext)
             } finally {
                 pendingResult.finish()

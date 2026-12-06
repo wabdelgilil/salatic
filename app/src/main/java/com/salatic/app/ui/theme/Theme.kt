@@ -8,17 +8,18 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 import com.salatic.app.data.model.ThemeOption
 
-val EmeraldPrimary = Color(0xFF0F766E)
-val EmeraldDark = Color(0xFF064E3B)
-val EmeraldLight = Color(0xFF14B8A6)
+val BluePrimary = Color(0xFF1D4ED8)
+val BlueDark = Color(0xFF1E3A8A)
+val BlueMidnight = Color(0xFF0F172A)
+val BlueLight = Color(0xFF60A5FA)
 val GoldAccent = Color(0xFFD97706)
 val GoldSoft = Color(0xFFFDE68A)
 
 private val LightColors = lightColorScheme(
-    primary = EmeraldPrimary,
+    primary = BluePrimary,
     onPrimary = Color.White,
-    primaryContainer = Color(0xFFCCFBF1),
-    onPrimaryContainer = Color(0xFF042F2E),
+    primaryContainer = Color(0xFFDBEAFE),
+    onPrimaryContainer = Color(0xFF1E3A8A),
     secondary = GoldAccent,
     onSecondary = Color.White,
     secondaryContainer = Color(0xFFFEF3C7),
@@ -27,15 +28,15 @@ private val LightColors = lightColorScheme(
     onBackground = Color(0xFF0F172A),
     surface = Color.White,
     onSurface = Color(0xFF0F172A),
-    surfaceVariant = Color(0xFFF1F5F9),
+    surfaceVariant = Color(0xFFEFF6FF),
     onSurfaceVariant = Color(0xFF475569)
 )
 
 private val DarkColors = darkColorScheme(
-    primary = EmeraldLight,
-    onPrimary = Color(0xFF042F2E),
-    primaryContainer = Color(0xFF115E59),
-    onPrimaryContainer = Color(0xFFCCFBF1),
+    primary = BlueLight,
+    onPrimary = Color(0xFF0F172A),
+    primaryContainer = Color(0xFF1E3A8A),
+    onPrimaryContainer = Color(0xFFDBEAFE),
     secondary = GoldSoft,
     onSecondary = Color(0xFF451A03),
     secondaryContainer = Color(0xFF78350F),

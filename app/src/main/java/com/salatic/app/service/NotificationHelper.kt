@@ -15,7 +15,9 @@ object NotificationHelper {
 
     const val CHANNEL_ADHAN = "salatic_adhan_channel"
     const val CHANNEL_IQAMA = "salatic_iqama_channel"
+    const val CHANNEL_STATUS = "salatic_status_channel"
     const val PLAYBACK_NOTIFICATION_ID = 4001
+    const val STATUS_NOTIFICATION_ID = 4002
     const val SILENT_NOTIFICATION_BASE_ID = 4100
 
     fun createChannels(context: Context) {
@@ -41,8 +43,71 @@ object NotificationHelper {
             enableVibration(false)
         }
 
+        val statusChannel = NotificationChannel(
+            CHANNEL_STATUS,
+            context.getString(R.string.channel_status_name),
+            NotificationManager.IMPORTANCE_LOW
+        ).apply {
+            description = context.getString(R.string.channel_status_desc)
+            setSound(null, null)
+            enableVibration(false)
+            setShowBadge(false)
+        }
+
         manager.createNotificationChannel(adhanChannel)
         manager.createNotificationChannel(iqamaChannel)
+        manager.createNotificationChannel(statusChannel)
+    }
+
+    fun buildStatusNotification(
+        context: Context,
+        title: String,
+        body: String
+    ): Notification {
+        val openAppIntent = PendingIntent.getActivity(
+            context,
+            2,
+            Intent(context, MainActivity::class.java).apply {
+                flags = Intent.FLAG_ACTIVITY_SINGLE_TOP or Intent.FLAG_ACTIVITY_CLEAR_TOP
+            },
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+        )
+
+        return NotificationCompat.Builder(context, CHANNEL_STATUS)
+            .setSmallIcon(R.drawable.ic_notification_mosque)
+            .setContentTitle(title)
+            .setContentText(body)
+            .setPriority(NotificationCompat.PRIORITY_LOW)
+            .setOngoing(true)
+            .setSilent(true)
+            .setOnlyAlertOnce(true)
+            .setContentIntent(openAppIntent)
+            .build()
+    }
+
+    fun formatStatusContent(
+        context: Context,
+        status: com.salatic.app.data.model.ActivePrayerStatus,
+        city: String,
+        date: java.time.LocalDate,
+        zone: java.time.ZoneId,
+        isArabic: Boolean
+    ): Pair<String, String> {
+        val hijri = com.salatic.app.data.calculator.PrayerTimeCalculator.formatHijriDate(date, isArabic)
+        val body = "$city • $hijri"
+        val title = when (status) {
+            is com.salatic.app.data.model.ActivePrayerStatus.IqamaCountdown -> {
+                val pName = prayerLabel(context, status.prayer)
+                val time = com.salatic.app.data.calculator.PrayerTimeCalculator.formatTime(status.iqamaTime, zone, isArabic)
+                context.getString(R.string.status_iqama_title, pName, time)
+            }
+            is com.salatic.app.data.model.ActivePrayerStatus.NextAdhan -> {
+                val pName = prayerLabel(context, status.prayer)
+                val time = com.salatic.app.data.calculator.PrayerTimeCalculator.formatTime(status.targetTime, zone, isArabic)
+                context.getString(R.string.status_next_prayer_title, pName, time)
+            }
+        }
+        return title to body
     }
 
     fun buildPlaybackNotification(

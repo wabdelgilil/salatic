@@ -1,6 +1,9 @@
 *.iml
 .gradle
 /local.properties
+*.jks
+keystore.properties
+Salatic-*.apk
 /.idea/
 .DS_Store
 /build
@@ -9,3 +12,6 @@
 .externalNativeBuild
 .cxx
 local.properties
+*.jks
+keystore.properties
+Salatic-*.apk
