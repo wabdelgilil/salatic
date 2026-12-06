@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Salatic</string>
+    <string name="widget_name">Salatic Prayer Times</string>
+    <string name="widget_description">Shows next prayer time and Iqama countdown</string>
+
+    <!-- Prayer Names -->
+    <string name="prayer_fajr">Fajr</string>
+    <string name="prayer_sunrise">Sunrise</string>
+    <string name="prayer_dhuhr">Dhuhr</string>
+    <string name="prayer_asr">Asr</string>
+    <string name="prayer_maghrib">Maghrib</string>
+    <string name="prayer_isha">Isha</string>
+
+    <!-- Home Screen -->
+    <string name="next_prayer">Next Prayer</string>
+    <string name="iqama_countdown_title">Iqama for %1$s in</string>
+    <string name="iqama_label">Iqama %1$s</string>
+    <string name="remaining_time">Remaining</string>
+    <string name="settings">Settings</string>
+    <string name="detect_location">Detect Location</string>
+    <string name="detecting_location">Detecting location…</string>
+    <string name="location_updated">Location updated: %1$s</string>
+    <string name="location_failed">Could not detect location. Please pick a city.</string>
+    <string name="stop_sound">Stop Sound</string>
+    <string name="flip_hint_active">Playing — flip phone face-down to silence</string>
+
+    <!-- Alert Modes -->
+    <string name="alert_adhan">Adhan</string>
+    <string name="alert_takbir">Short Takbir</string>
+    <string name="alert_silent">Notification Only</string>
+    <string name="alert_off">Muted</string>
+
+    <!-- Settings Sections -->
+    <string name="section_location">Location &amp; Calculation</string>
+    <string name="section_audio">Adhan &amp; Audio</string>
+    <string name="section_iqama">Iqama Settings</string>
+    <string name="section_flip">Flip to Silence</string>
+    <string name="section_general">General &amp; Permissions</string>
+
+    <!-- Location & Calculation -->
+    <string name="current_city">City</string>
+    <string name="auto_detect_network">Auto-detect (Network / IP)</string>
+    <string name="choose_city_manual">Choose City Manually</string>
+    <string name="search_city_hint">Search city or country…</string>
+    <string name="calculation_method">Calculation Method</string>
+    <string name="madhab_label">Asr Juristic Method</string>
+    <string name="madhab_shafi">Standard (Shafi\'i / Maliki / Hanbali)</string>
+    <string name="madhab_hanafi">Hanafi</string>
+    <string name="manual_adjustment">Manual Time Adjustment (minutes)</string>
+
+    <!-- Calculation Methods -->
+    <string name="method_umm_al_qura">Umm Al-Qura (Makkah)</string>
+    <string name="method_egyptian">Egyptian General Authority</string>
+    <string name="method_mwl">Muslim World League</string>
+    <string name="method_karachi">University of Islamic Sciences, Karachi</string>
+    <string name="method_isna">ISNA (North America)</string>
+    <string name="method_dubai">Dubai</string>
+    <string name="method_qatar">Qatar</string>
+    <string name="method_kuwait">Kuwait</string>
+    <string name="method_turkey">Turkey (Diyanet)</string>
+
+    <!-- Audio Settings -->
+    <string name="adhan_sound">Adhan Sound</string>
+    <string name="sound_adhan_soft">Calm Adhan Tone</string>
+    <string name="sound_takbir_short">Short Takbir Tone</string>
+    <string name="iqama_sound">Iqama Alert Tone</string>
+    <string name="test_adhan_sound">Preview Adhan Sound</string>
+    <string name="test_iqama_sound">Preview Iqama Sound</string>
+
+    <!-- Iqama Settings -->
+    <string name="enable_iqama">Enable Iqama Alert &amp; Countdown</string>
+    <string name="iqama_minutes_suffix">%1$d min</string>
+    <string name="iqama_off">Off</string>
+
+    <!-- Flip to Silence -->
+    <string name="enable_flip_to_silence">Flip Phone to Silence</string>
+    <string name="flip_description">Automatically stop Adhan or Iqama sound when you turn your phone face-down.</string>
+    <string name="vibrate_on_flip">Short Vibration on Silence</string>
+    <string name="test_flip_button">Test Flip-to-Silence</string>
+    <string name="test_flip_active">Playing test sound… Flip your phone face-down now!</string>
+    <string name="test_flip_success">Silenced by flipping the phone!</string>
+
+    <!-- General & Permissions -->
+    <string name="language_label">Language</string>
+    <string name="language_system">System Default</string>
+    <string name="language_ar">العربية</string>
+    <string name="language_en">English</string>
+    <string name="theme_label">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="notification_permission_title">Notifications</string>
+    <string name="exact_alarm_permission_title">Exact Alarms</string>
+    <string name="permission_granted">Enabled</string>
+    <string name="permission_needed">Tap to enable</string>
+
+    <!-- Notifications -->
+    <string name="channel_adhan_name">Adhan Alerts</string>
+    <string name="channel_adhan_desc">Prayer time Adhan notifications</string>
+    <string name="channel_iqama_name">Iqama Alerts</string>
+    <string name="channel_iqama_desc">Iqama reminder notifications</string>
+    <string name="notif_adhan_title">Time for %1$s Prayer</string>
+    <string name="notif_adhan_body">Flip phone face-down or tap Stop to silence</string>
+    <string name="notif_iqama_title">Iqama for %1$s Prayer</string>
+    <string name="notif_iqama_body">Time to stand for prayer — flip phone to silence</string>
+    <string name="action_stop">Stop</string>
+    <string name="close">Close</string>
+    <string name="back">Back</string>
+</resources>

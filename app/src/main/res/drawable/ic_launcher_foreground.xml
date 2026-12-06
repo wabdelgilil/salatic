@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple crescent moon & star icon -->
+    <path
+        android:fillColor="#FDE68A"
+        android:pathData="M60,30 A24,24 0 1,0 60,78 A18.5,18.5 0 1,1 60,30 Z" />
+    <path
+        android:fillColor="#FEF3C7"
+        android:pathData="M67,42 L69.2,47.2 L74.8,47.6 L70.5,51.2 L71.8,56.8 L67,53.8 L62.2,56.8 L63.5,51.2 L59.2,47.6 L64.8,47.2 Z" />
+</vector>
