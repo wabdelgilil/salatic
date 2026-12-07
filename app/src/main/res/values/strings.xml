@@ -62,7 +62,7 @@
 
     <!-- Audio Settings -->
     <string name="adhan_sound">Adhan Sound</string>
-    <string name="sound_adhan_soft">Sheikh Mohamed Refaat (Egypt)</string>
+    <string name="sound_adhan_soft">Sheikh Mahmoud Ali Al-Banna (Egypt)</string>
     <string name="sound_takbir_short">Short Takbir Tone</string>
     <string name="iqama_sound">Iqama Alert Tone</string>
     <string name="test_adhan_sound">Preview Adhan Sound</string>

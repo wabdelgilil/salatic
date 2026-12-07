@@ -62,7 +62,7 @@
 
     <!-- Audio Settings -->
     <string name="adhan_sound">صوت الأذان</string>
-    <string name="sound_adhan_soft">الشيخ محمد رفعت (مصر)</string>
+    <string name="sound_adhan_soft">الشيخ محمود علي البنا (مصر)</string>
     <string name="sound_takbir_short">تكبيرة قصيرة</string>
     <string name="iqama_sound">نغمة تنبيه الإقامة</string>
     <string name="test_adhan_sound">معاينة صوت الأذان</string>
