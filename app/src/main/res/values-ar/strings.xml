@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">صلاتي</string>
-    <string name="widget_name">مواقيت الصلاة - صلاتي</string>
-    <string name="widget_description">يعرض الصلاة القادمة والوقت المتبقي للإقامة</string>
+    <string name="widget_name">صلاتي — الصلاة القادمة</string>
+    <string name="widget_description">ويدجت مختصر يعرض الصلاة القادمة والوقت المتبقي للإقامة</string>
+    <string name="widget_full_name">صلاتي — جدول الصلوات</string>
+    <string name="widget_full_description">ويدجت يعرض جدول الصلوات الخمس كاملة مع تمييز الصلاة القادمة</string>
 
     <!-- Prayer Names -->
     <string name="prayer_fajr">الفجر</string>

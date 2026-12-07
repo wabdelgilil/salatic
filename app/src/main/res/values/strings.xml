@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Salatic</string>
-    <string name="widget_name">Salatic Prayer Times</string>
-    <string name="widget_description">Shows next prayer time and Iqama countdown</string>
+    <string name="widget_name">Salatic — Next Prayer</string>
+    <string name="widget_description">Compact widget showing next prayer and Iqama</string>
+    <string name="widget_full_name">Salatic — Full Schedule</string>
+    <string name="widget_full_description">Shows all 5 daily prayer times and next prayer status</string>
 
     <!-- Prayer Names -->
     <string name="prayer_fajr">Fajr</string>

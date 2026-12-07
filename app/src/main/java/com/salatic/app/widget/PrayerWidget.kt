@@ -161,6 +161,9 @@ object PrayerWidgetUpdater {
             if (manager.getGlanceIds(PrayerWidget::class.java).isNotEmpty()) {
                 PrayerWidget().updateAll(context)
             }
+            if (manager.getGlanceIds(FullScheduleWidget::class.java).isNotEmpty()) {
+                FullScheduleWidget().updateAll(context)
+            }
         }
     }
 }

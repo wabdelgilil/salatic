@@ -77,7 +77,7 @@
             </intent-filter>
         </receiver>
 
-        <!-- Jetpack Glance Home Screen Widget -->
+        <!-- Jetpack Glance Home Screen Widget 1: Next Prayer (Compact) -->
         <receiver
             android:name=".widget.PrayerWidgetReceiver"
             android:exported="true"
@@ -88,6 +88,19 @@
             <meta-data
                 android:name="android.appwidget.provider"
                 android:resource="@xml/prayer_widget_info" />
+        </receiver>
+
+        <!-- Jetpack Glance Home Screen Widget 2: Full Daily Prayer Schedule -->
+        <receiver
+            android:name=".widget.FullScheduleWidgetReceiver"
+            android:exported="true"
+            android:label="@string/widget_full_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/full_schedule_widget_info" />
         </receiver>
 
         <!-- AppCompat per-app locale storage service for Android < 13 -->
